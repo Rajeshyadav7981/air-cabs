@@ -218,6 +218,8 @@ button { font: inherit; cursor: pointer; border: 0; background: none; }
 .eyebrow { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
 .section h2 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.2; letter-spacing: -1px; color: var(--primary); }
 .section-head p { color: var(--muted); margin-top: 12px; font-size: 17px; }
+.photo-banner { display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); margin: 0 auto 36px; }
+.about .photo-banner { margin: 20px auto 24px; }
 .hl-text { color: var(--accent-dark); }
 
 /* Filters / chips */
@@ -425,6 +427,7 @@ button { font: inherit; cursor: pointer; border: 0; background: none; }
   /* sections */
   .section { padding: 48px 0; }
   .section-head { margin-bottom: 24px; }
+  .photo-banner { border-radius: 12px; margin-bottom: 22px; }
   .section h2 { font-size: 25px; }
   .section-head p { font-size: 15px; }
 
